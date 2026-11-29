@@ -1,7 +1,7 @@
 # example_prompt
 
 
-[vecror](./img/vector.webp)
+![vecror](./img/vector.webp)
 
 ```
 技術ブログのサムネイル用のフラットなベクターイラスト。
